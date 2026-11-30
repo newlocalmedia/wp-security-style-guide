@@ -44,4 +44,4 @@ body:
     attributes:
       label: Tracking links
       description: Link any related issues or pull requests opened as a result of this review.
-      placeholder: https://github.com/dknauss/wp-security-hardening-guide/issues/123
+      placeholder: https://github.com/newlocalmedia/wp-security-hardening-guide/issues/123
