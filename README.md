@@ -1,5 +1,5 @@
 # WordPress Security Style Guide
-[![License](https://img.shields.io/github/license/dknauss/wp-security-style-guide)](LICENSE) [![CI](https://github.com/dknauss/wp-security-style-guide/actions/workflows/generate-docs.yml/badge.svg)](https://github.com/dknauss/wp-security-style-guide/actions/workflows/generate-docs.yml) [![Latest Release](https://img.shields.io/github/v/release/dknauss/wp-security-style-guide)](https://github.com/dknauss/wp-security-style-guide/releases) [![Security Policy](https://img.shields.io/badge/security-policy-4c1)](SECURITY.md) [![AI Authorship](https://img.shields.io/badge/AI%20authorship-disclosed-8a63d2.svg)](docs/ai-authorship.md)
+[![License](https://img.shields.io/github/license/dknauss/wp-security-style-guide)](LICENSE) [![CI](https://github.com/newlocalmedia/wp-security-style-guide/actions/workflows/generate-docs.yml/badge.svg)](https://github.com/newlocalmedia/wp-security-style-guide/actions/workflows/generate-docs.yml) [![Latest Release](https://img.shields.io/github/v/release/dknauss/wp-security-style-guide)](https://github.com/newlocalmedia/wp-security-style-guide/releases) [![Security Policy](https://img.shields.io/badge/security-policy-4c1)](SECURITY.md) [![AI Authorship](https://img.shields.io/badge/AI%20authorship-disclosed-8a63d2.svg)](docs/ai-authorship.md)
 
 
 A comprehensive guide for writing about WordPress and security with clarity, honesty, and empowerment.
@@ -10,7 +10,7 @@ This is an **editorial reference** — it answers **"how do I write about it?"**
 
 It provides voice, tone, terminology, and formatting conventions for anyone communicating about WordPress security. The target reader is a technical writer, developer advocate, marketing team member, or security professional drafting advisories, blog posts, documentation, or incident communications.
 
-This document is **not** a hardening guide (use the [Hardening Guide](https://github.com/dknauss/wp-security-hardening-guide) for implementation advice), **not** an audit checklist (use the [Security Benchmark](https://github.com/dknauss/wp-security-benchmark) for compliance verification), and **not** an operational runbook (use the [Operations Runbook](https://github.com/dknauss/wordpress-runbook-template) for step-by-step procedures).
+This document is **not** a hardening guide (use the [Hardening Guide](https://github.com/newlocalmedia/wp-security-hardening-guide) for implementation advice), **not** an audit checklist (use the [Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark) for compliance verification), and **not** an operational runbook (use the [Operations Runbook](https://github.com/newlocalmedia/wordpress-runbook-template) for step-by-step procedures).
 
 ## Overview
 
@@ -40,9 +40,9 @@ This style guide is one of four complementary documents covering WordPress secur
 
 | Document | Purpose |
 |---|---|
-| **[WordPress Security Benchmark](https://github.com/dknauss/wp-security-benchmark)** | Audit checklist — "what to verify." Prescriptive, auditable hardening controls for compliance verification. |
-| **[WordPress Security Hardening Guide](https://github.com/dknauss/wp-security-hardening-guide)** | Advisory — "what to implement." Enterprise-focused security architecture and threat mitigation. |
-| **[WordPress Operations Runbook](https://github.com/dknauss/wordpress-runbook-template)** | Operational — "how to do it." Step-by-step procedures, code snippets, and incident response playbooks. |
+| **[WordPress Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark)** | Audit checklist — "what to verify." Prescriptive, auditable hardening controls for compliance verification. |
+| **[WordPress Security Hardening Guide](https://github.com/newlocalmedia/wp-security-hardening-guide)** | Advisory — "what to implement." Enterprise-focused security architecture and threat mitigation. |
+| **[WordPress Operations Runbook](https://github.com/newlocalmedia/wordpress-runbook-template)** | Operational — "how to do it." Step-by-step procedures, code snippets, and incident response playbooks. |
 
 ## Usage
 
@@ -63,7 +63,7 @@ Recommended foundational training: [Learn WordPress — Writing in the WordPress
 
 ## AI-Assisted Editorial Process
 
-This document and the three related documents in this series are revised with the assistance of frontier LLMs. Multiple models independently review all four documents for factual errors, outdated guidance, and cross-document misalignments, using WordPress technical documentation as primary authority for product facts and the Learn WordPress course [Writing in the WordPress voice](https://learn.wordpress.org/course/writing-in-the-wordpress-voice/) as primary authority for WordPress-specific voice and accessibility guidance. A human editor reviews, approves, or rejects every recommended change before it is applied. For the full methodology, see **[AI-Assisted Documentation Processes](https://github.com/dknauss/ai-assisted-docs)**. The machine-readable editorial agent skills and cross-document consistency rules are in the [skills directory](https://github.com/dknauss/ai-assisted-docs/tree/main/wp-docs-skills).
+This document and the three related documents in this series are revised with the assistance of frontier LLMs. Multiple models independently review all four documents for factual errors, outdated guidance, and cross-document misalignments, using WordPress technical documentation as primary authority for product facts and the Learn WordPress course [Writing in the WordPress voice](https://learn.wordpress.org/course/writing-in-the-wordpress-voice/) as primary authority for WordPress-specific voice and accessibility guidance. A human editor reviews, approves, or rejects every recommended change before it is applied. For the full methodology, see **[AI-Assisted Documentation Processes](https://github.com/newlocalmedia/ai-assisted-docs)**. The machine-readable editorial agent skills and cross-document consistency rules are in the [skills directory](https://github.com/newlocalmedia/ai-assisted-docs/tree/main/wp-docs-skills).
 
 ## Project Health
 
