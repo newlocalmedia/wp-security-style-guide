@@ -4,6 +4,9 @@ All notable changes to the WordPress Security Style Guide.
 
 ## Unreleased
 
+### Changed
+- Glossary: the Abilities API entry covers WordPress 7.2, including `required_capabilities`. Recorded in `ai-assisted-docs/reviews/wordpress-7.2-delta-review-2026-12-18.md`.
+
 ### Fixed
 - Corrected findings from the 2026-10-07 documentation review and verification round. Recorded in `ai-assisted-docs/reviews/rounds/2026-10-07/`. Sections 1–2 were not changed.
 - Glossary: corrected the Application password, Nonce, PHP security directives, SSRF, and `xmlrpc.php` entries.
