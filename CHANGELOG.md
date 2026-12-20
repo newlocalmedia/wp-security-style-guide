@@ -5,6 +5,7 @@ All notable changes to the WordPress Security Style Guide.
 ## Unreleased
 
 ### Changed
+- Regenerated the PDF, DOCX, and EPUB files with the WordPress 7.2 changes (Generate Docs run 50656593976).
 - Glossary: the Abilities API entry covers WordPress 7.2, including `required_capabilities`. Recorded in `ai-assisted-docs/reviews/wordpress-7.2-delta-review-2026-12-18.md`.
 
 ### Fixed
